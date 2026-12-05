@@ -42,4 +42,4 @@
 
 ## 脸的参考
 
-脸不按以上图片的脸建模。脸按项目所有者的 2D 立绘对齐（圆润椭圆脸、黑色锯齿刘海、粗眉、黄绿荧光眼、下巴与脸颊缝线、两颗小尖牙），立绘由所有者私下提供。身体参考图只决定身体。
+脸不按以上图片的脸建模。脸按立绘对齐（圆润椭圆脸、黑色锯齿刘海、粗眉、黄绿荧光眼、下巴与脸颊缝线、两颗小尖牙），立绘图包与做法说明在面部仓库 [forsaken-wardrobe-face-model 的 PORTRAIT_GUIDE.md](https://github.com/j101311/forsaken-wardrobe-face-model/blob/main/PORTRAIT_GUIDE.md)。身体参考图只决定身体。
