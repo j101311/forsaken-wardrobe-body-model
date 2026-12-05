@@ -21,6 +21,7 @@
 ## 目录
 
 - `MODELING_SPEC.md` — 建模规格（比例、特征、槽位锚点、导出要求、验收标准）
+- `TECH_ROUTES.md` — 现成换衣/人物建模项目的技术路线调研（人物与衣服各自怎么建）
 - `reference/REFERENCE.md` — 参考图说明与量测标准（图片在 `reference/images/`）
 - `CONTRIBUTING.md` — 交接与 PR 流程（交付物放哪、怎么提 PR、怎么验收）
 - `model/` — 交付物目录（建好的 GLB 放这里提 PR）
