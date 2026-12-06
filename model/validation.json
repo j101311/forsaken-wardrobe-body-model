@@ -1,0 +1,99 @@
+{
+  "poly": {
+    "body_with_head": 14993,
+    "head": 4133,
+    "coat": 3586,
+    "top": 1376,
+    "pants": 1140,
+    "shoes": 2368
+  },
+  "limits": {
+    "body": 30000,
+    "head": 15000,
+    "garment": 10000
+  },
+  "pass": {
+    "body": true,
+    "head": true,
+    "coat": true,
+    "top": true,
+    "pants": true,
+    "shoes": true
+  },
+  "anchors_face": {
+    "neck_ring_center": [
+      0.0,
+      -0.28,
+      1.575
+    ],
+    "neck_ring_radius_m": 0.038,
+    "hat_anchor": [
+      0.0,
+      -0.295,
+      1.755
+    ],
+    "hat_radius_m": 0.11,
+    "glasses_nose_bridge": [
+      0.0,
+      -0.405,
+      1.615
+    ],
+    "glasses_ear_L": [
+      -0.095,
+      -0.3,
+      1.615
+    ],
+    "glasses_ear_R": [
+      0.095,
+      -0.3,
+      1.615
+    ]
+  },
+  "anchors_body": {
+    "necklace": [
+      0.0,
+      -0.2,
+      1.48
+    ],
+    "watch_L": [
+      -0.245,
+      -0.17,
+      0.74
+    ],
+    "watch_R": [
+      0.245,
+      -0.17,
+      0.74
+    ],
+    "ring_R": [
+      0.265,
+      -0.22000000000000003,
+      0.62
+    ],
+    "belt": [
+      0.0,
+      0.02,
+      0.95
+    ],
+    "bag": [
+      0.18,
+      0.05,
+      1.05
+    ],
+    "main_hand": [
+      0.245,
+      -0.25,
+      0.59
+    ],
+    "off_hand": [
+      -0.245,
+      -0.25,
+      0.59
+    ],
+    "wand": [
+      0.245,
+      -0.27,
+      0.56
+    ]
+  }
+}
